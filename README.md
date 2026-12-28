@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/home-screen.svg" width="100%" alt="Ahmad Yaseen's home screen. The tiles are his projects: BMO, AnyPS5 Launcher, Hopcord, Brackora, AnyPS5 contributions and the ay_os portfolio.">
+<img src="assets/home-screen.svg" width="100%" alt="Ahmad Yaseen's home screen. The tiles are BMO, SkyTether, Hilal, repo-life, AnyPS5 Launcher, his open source fixes and Brackora.">
 
-<a href="https://www.linkedin.com/in/ahmad-yaseen-8937942a0/"><img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Yaseen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/ahmad3a4/"><img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Yaseen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:ai.ahmad.3a4@gmail.com"><img src="https://img.shields.io/badge/Email-ai.ahmad.3a4%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://github.com/ahmad3a4?tab=followers"><img src="https://img.shields.io/github/followers/ahmad3a4?style=for-the-badge&logo=github&label=Followers&color=1d3fa8" alt="GitHub followers"></a>
 
@@ -10,82 +10,105 @@
 
 ## Hi there 👋, I'm Ahmad
 
-**Data Science & AI Engineer · Technical Entrepreneur · Full-Stack Developer**
+**AI Engineer · Founder of Brackora**
 
-I specialize in building high-performance, low-latency AI pipelines, autonomous systems, and scalable web solutions. As the founder of **Brackora**, I bridge the gap between complex programming and practical digital automation.
+I build AI that runs in the real world: a talking robot on a Raspberry Pi, a drone that finds and follows a person, and apps people can install today.
 
-Lately I've also been getting PS5 software running on PC. I built a launcher for [AnyPS5](https://github.com/boykopovar/AnyPS5) and contribute fixes to its reimplemented PS5 system libraries.
+- 💼 **Open to full-time roles** in AI, machine learning, computer vision or software engineering, hybrid in Amman or remote.
+- 🎓 **Data Science and AI** at The Hashemite University. My graduation project was an autonomous drone that detects and tracks people with YOLOv8 on a Raspberry Pi 5 and steers through a Pixhawk flight controller.
+- 🏆 **First place** at the AI for Future Work Hackathon, The Hashemite University, 2026.
+- 🏢 **Brackora:** I build websites and software for businesses in Jordan, from the first meeting to launch and support.
 
-### 🚀 What I do
-
-- **AI & Computer Vision:** developing real-time inference models and tracking systems.
-- **Edge Computing:** running local LLMs and optimizing TTS/STT pipelines on constrained hardware.
-- **Web Development:** crafting clean, responsive, and robust digital platforms.
-- **Systems & emulation:** C++ fixes to AnyPS5, written to match FreeBSD (the PS5's OS base), and tooling around it.
-
-## 🎮 Featured projects
+## 🚀 Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [AnyPS5 Launcher](https://github.com/ahmad3a4/AnyPS5-Launcher)
-A PS5-style home screen and game library for AnyPS5 on Windows: add a game, press Play. It converts, checks compatibility, and launches, and it stays on the newest AnyPS5 straight from the official repo.
+### [BMO](https://github.com/ahmad3a4/bmo)
 
-<a href="https://github.com/ahmad3a4/AnyPS5-Launcher"><img src="https://raw.githubusercontent.com/ahmad3a4/AnyPS5-Launcher/main/docs/screenshots/console-view.png" width="100%" alt="AnyPS5 Launcher's PS5-style home screen"></a>
+<a href="https://github.com/ahmad3a4/bmo"><img src="https://raw.githubusercontent.com/ahmad3a4/bmo/main/docs/images/bmo-desk.jpg" width="100%" alt="BMO, a small green robot with a face on its screen, on a desk at night"></a>
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Tkinter](https://img.shields.io/badge/Tkinter-555?logo=python&logoColor=white) ![MIT](https://img.shields.io/badge/license-MIT-blue) [![Stars](https://img.shields.io/github/stars/ahmad3a4/AnyPS5-Launcher?style=flat&logo=github&label=stars)](https://github.com/ahmad3a4/AnyPS5-Launcher/stargazers)
+A 3D-printed robot companion that wakes on "hey bmo" and talks in English and Arabic. It recognises people by face and voice, and turns speech into text in about half a second. Inspired by BMO from Adventure Time.
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Raspberry Pi 5](https://img.shields.io/badge/Raspberry%20Pi%205-A22846?logo=raspberrypi&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) [![Stars](https://img.shields.io/github/stars/ahmad3a4/bmo?style=flat&logo=github&label=stars)](https://github.com/ahmad3a4/bmo)
 
 </td>
 <td width="50%" valign="top">
 
-### [BMO](https://github.com/ahmad3a4/bmo)
-A real-time, voice-interactive AI companion with true personality, sub-second latency, and a face that shows its feelings. Inspired by BMO from Adventure Time, running on a Raspberry Pi 5.
+### [SkyTether](https://github.com/ahmad3a4/skytether)
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi%205-A22846?logo=raspberrypi&logoColor=white) [![Stars](https://img.shields.io/github/stars/ahmad3a4/bmo?style=flat&logo=github&label=stars)](https://github.com/ahmad3a4/bmo/stargazers)
+<a href="https://github.com/ahmad3a4/skytether"><img src="https://raw.githubusercontent.com/ahmad3a4/skytether/main/docs/assets/demo.webp" width="100%" alt="SkyTether marks six astronauts as unknown and locks onto the one person it knows"></a>
 
-### [Hopcord](https://github.com/ahmad3a4/hopcord)
-An original 2D platformer that runs live inside a Discord voice channel as a Discord Activity. Race whoever else is in the call to the flag.
+A drone camera that learns one face, picks that person out of a group and keeps them in frame. The vision runs in real time on an ordinary CPU. So far the flying part is tested with a simulated copter, not on a real drone.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Discord](https://img.shields.io/badge/Discord%20Activity-5865F2?logo=discord&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![ArduPilot](https://img.shields.io/badge/ArduPilot-333?logoColor=white)
 
-### [ay_os portfolio](https://github.com/ahmad3a4/portfolio)
-My portfolio, rebuilt as a fake operating-system desktop.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+### [Hilal](https://github.com/ahmad3a4/hilal-island)
+
+<a href="https://github.com/ahmad3a4/hilal-island"><img src="https://raw.githubusercontent.com/ahmad3a4/hilal-island/main/docs/screenshots/hero.png" width="100%" alt="Hilal showing a Quran verse, prayer times and the song that is playing"></a>
+
+A Dynamic Island for Windows: prayer times with the azan, media controls, a volume mixer and downloads in one small bar. Free, and [on the Microsoft Store](https://apps.microsoft.com/detail/9p08w74cdl2g).
+
+![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000?logo=rust&logoColor=white) [![Stars](https://img.shields.io/github/stars/ahmad3a4/hilal-island?style=flat&logo=github&label=stars)](https://github.com/ahmad3a4/hilal-island)
+
+</td>
+<td width="50%" valign="top">
+
+### [repo-life](https://github.com/ahmad3a4/repo-life)
+
+<a href="https://github.com/ahmad3a4/repo-life"><img src="https://raw.githubusercontent.com/ahmad3a4/repo-life/main/docs/react.svg" width="100%" alt="Thirteen years of facebook/react as one animated picture"></a>
+
+Turns a repository's whole history into one animated picture for its README. Try it on yours with `npx repo-life`, or let the GitHub Action keep it up to date. Above: thirteen years of React.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) [![npm](https://img.shields.io/npm/v/repo-life?logo=npm&label=npm)](https://www.npmjs.com/package/repo-life)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [AnyPS5 Launcher](https://github.com/ahmad3a4/AnyPS5-Launcher)
+
+<a href="https://github.com/ahmad3a4/AnyPS5-Launcher"><img src="https://raw.githubusercontent.com/ahmad3a4/AnyPS5-Launcher/main/docs/screenshots/console-view.png" width="100%" alt="AnyPS5 Launcher's PS5-style home screen"></a>
+
+A PS5-style home screen and game library for the open-source AnyPS5 project on Windows: add a game, press Play. Built in Python with no outside libraries.
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) [![Stars](https://img.shields.io/github/stars/ahmad3a4/AnyPS5-Launcher?style=flat&logo=github&label=stars)](https://github.com/ahmad3a4/AnyPS5-Launcher)
+
+</td>
+<td width="50%" valign="top">
+
+### More to try
+
+- **[Hopcord](https://github.com/ahmad3a4/hopcord):** a 2D platformer that runs live inside a Discord voice channel. Race whoever is in the call to the flag.
+- **[gh-achievements](https://github.com/ahmad3a4/gh-achievements):** see any GitHub user's achievements and progress, and add a card that updates itself to your profile.
+- **[free-games-discord](https://github.com/ahmad3a4/free-games-discord):** posts free games from Steam, Epic, GOG and itch.io to your Discord server, without a server of your own.
 
 </td>
 </tr>
 </table>
 
-## 🧩 Open source: AnyPS5
+## 🧩 Merged into other projects
 
-[AnyPS5](https://github.com/boykopovar/AnyPS5) converts PS5 executables into native PC programs and reimplements the PS5's system libraries. My contributions so far:
+| Project | What I fixed or added |
+|---|---|
+| **[recast](https://github.com/benjamn/recast)**, the code printer behind jscodeshift | [#1523](https://github.com/benjamn/recast/pull/1523) Keeps a file's own line endings. Before, changing one line on Windows could rewrite every line of the file. |
+| **[AnyPS5](https://github.com/boykopovar/AnyPS5)**, which turns PS5 programs into native PC programs | [#5502](https://github.com/boykopovar/AnyPS5/pull/5502) Adds a missing kernel function that stopped a Java 25 homebrew app from loading. |
+| | [#5831](https://github.com/boykopovar/AnyPS5/pull/5831) Makes appending to a file safe on Windows. Writes at the same moment were losing about 1 in 8 lines. |
+| | [#6287](https://github.com/boykopovar/AnyPS5/pull/6287) The same fix for `fopen` and `freopen`, found through the log of a media center that was losing characters. |
+| **[zanadir](https://github.com/MustacheCase/zanadir)**, a security check for build pipelines | [#461](https://github.com/MustacheCase/zanadir/pull/461) Recognises revive as a Go linter. |
 
-| | Contribution | Status |
-|---|---|---|
-| 🔧 | [**#5502**](https://github.com/boykopovar/AnyPS5/pull/5502) `sysctlnametomib`: a missing kernel function that stopped a Java 25 homebrew app from loading. Written to match FreeBSD; verified by a contributor and merged by a maintainer. | ![](https://img.shields.io/github/pulls/detail/state/boykopovar/AnyPS5/5502?label=%20) |
-| 🔧 | [**#5831**](https://github.com/boykopovar/AnyPS5/pull/5831) Atomic `O_APPEND` writes on Windows: concurrent appends were losing about 1 in 8 lines. Cross-checked by contributors on Windows and Linux, then merged. | ![](https://img.shields.io/github/pulls/detail/state/boykopovar/AnyPS5/5831?label=%20) |
-| 🔧 | [**#6287**](https://github.com/boykopovar/AnyPS5/pull/6287) The same fix for `fopen`/`freopen` append streams, found through the log of the PS5MC media center, which was losing characters. | ![](https://img.shields.io/github/pulls/detail/state/boykopovar/AnyPS5/6287?label=%20) |
-| 🐞 | [**#5931**](https://github.com/boykopovar/AnyPS5/issues/5931) Found that closing Syobon Action crashed AnyPS5's exit path, then validated the two fixes on Windows. | ![](https://img.shields.io/github/issues/detail/state/boykopovar/AnyPS5/5931?label=%20) |
-| 🎮 | Game bring-up threads: [Java 25 LAN / DNS (#5501)](https://github.com/boykopovar/AnyPS5/discussions/5501), which now starts on AnyPS5, and [Syobon Action (#5932)](https://github.com/boykopovar/AnyPS5/discussions/5932) | |
+## 🛠️ Tools I use
 
-## 🛠️ Tech stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Piper TTS](https://img.shields.io/badge/Piper%20TTS-444?style=flat-square)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**AI and vision:** Python, YOLOv8, OpenCV, Whisper, Ollama, Piper TTS<br>
+**Apps and web:** JavaScript, TypeScript, Node.js, Electron, HTML, CSS, SQL<br>
+**Systems:** C++, Raspberry Pi, Linux, Docker, Git
 
 ## 🐍 Contributions
 
@@ -95,7 +118,6 @@ My portfolio, rebuilt as a fake operating-system desktop.
   <img alt="A snake eating Ahmad's GitHub contribution graph" src="https://raw.githubusercontent.com/ahmad3a4/ahmad3a4/output/github-snake.svg">
 </picture>
 
-## 📫 Let's connect
+## 📫 Let's talk
 
-- **LinkedIn:** [ahmad-yaseen-8937942a0](https://www.linkedin.com/in/ahmad-yaseen-8937942a0/)
-- **Email:** [ai.ahmad.3a4@gmail.com](mailto:ai.ahmad.3a4@gmail.com)
+Message me on [LinkedIn](https://www.linkedin.com/in/ahmad3a4/) or write to [ai.ahmad.3a4@gmail.com](mailto:ai.ahmad.3a4@gmail.com).
